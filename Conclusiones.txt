@@ -1,0 +1,17 @@
+===============================
+        CONCLUSIONES
+===============================
+
+1. Resumen de la prueba
+-----------------------
+Se realizó una prueba de carga sobre el endpoint de login usando JMeter,
+simulando al menos 20 transacciones por segundo con usuarios parametrizados
+desde un archivo CSV.
+
+2. Resultados obtenidos
+-----------------------
+- Tiempo promedio de respuesta: menor a 1.5 segundos (cumple el requisito)
+- Tasa de error: menor al 3% del total de peticiones
+- La mayoría de las respuestas retornaron códigos 200 y 201 esperados.
+- Algunos usuarios generaron errores (401 - Unauthorized) debido a 
+  credenciales inválidas, lo cual fue contemplado en la tasa de error aceptable.
